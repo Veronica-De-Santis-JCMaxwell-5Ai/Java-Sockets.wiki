@@ -8,3 +8,5 @@ Dopo aver visualizzato le opzioni all'utente si connette al socket per ricevere 
 Spedisce al server la stringa digitata dall'utente e contemporaneamente la stampa a video su client. Infine chiude il socket.
 
 **Listener** - Listener.java e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server. In questo caso il client riceve il testo e lo scrive su terminale, nel caso in cui riceva "Bye" chiude il socket e termina il client.
+Si connette al socket per poter leggere i dati che arrivano al client e scrive sul terminale il testo ricevuto.
+Controlla poi se il testo ricevuto dal Server contiene "Bye". Se cosi è, termina il client
