@@ -1,5 +1,5 @@
 **LATO CLIENT**
-
+<p align="justify">
 **ClientTesto** - 
 ClientTesto.java e' il programma per connettersi ad un Server usando i socket ed inviare il testo ricevuto dalla linea di comando.
 Utilizza un "Thread" per l'ascolto dei messaggi provenienti dal Server.
@@ -10,5 +10,4 @@ Spedisce al server la stringa digitata dall'utente e contemporaneamente la stamp
 
 **Listener** - 
 Listener.java e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server. In questo caso il client riceve il testo e lo scrive su terminale, nel caso in cui riceva "Bye" chiude il socket e termina il client.
-
- 
+</p>
