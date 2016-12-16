@@ -20,4 +20,4 @@ Poi, passando per un if, se il testo inserito da Client(utente) è _Nickname_ st
 Infine si è aggiunto un metodo che ritorna il nickname per agevolare le operazioni.
 
 _P.S.:_
-Gestione nickname - Per la gestione dei nickname è stata scelta una _lista_ perché di facile manipolazione e senza restrizioni legate all'allocazione di spazio
+***Gestione nickname*** - Per la gestione dei nickname è stata scelta una _lista_ perché di facile manipolazione e senza restrizioni legate all'allocazione di spazio
