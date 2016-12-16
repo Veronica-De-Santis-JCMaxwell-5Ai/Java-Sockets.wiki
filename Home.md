@@ -1,4 +1,4 @@
-**LATO CLIENT**
+##LATO CLIENT
 
 **ClientTesto** - ClientTesto.java e' il programma per connettersi ad un Server usando i socket ed inviare il testo ricevuto dalla linea di comando.
 Utilizza un "Thread" per l'ascolto dei messaggi provenienti dal Server.
@@ -11,7 +11,7 @@ Spedisce al server la stringa digitata dall'utente e contemporaneamente la stamp
 Si connette al socket per poter leggere i dati che arrivano al client e scrive sul terminale il testo ricevuto.
 Controlla poi se il testo ricevuto dal Server contiene "Bye". Se cosi è, termina il client.
 
-**LATO SERVER**
+##LATO SERVER
 
 **ServerTestoMultiThreaded** - Server che attende per richieste di connessioni da Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
 Inizialmente dichiara la lista contenente i nomi degli utenti. Poi controlla, come nel ClientTesto(gia commentato) che la stringa sia scritta in modo corretto. Se la stringa è univoca legge il numero di porta inserito e procede creando l'oggetto server di tipo server socket passandogli il numero della porta. Cicla di continuo affinchè tutti i nuovi client vengano registrati nella lista ed eseguiti come thread
