@@ -21,4 +21,4 @@ Le prime righe del codice sono dedicate alla dichiarazione della variabile per c
 Poi, passando per un if, scrive il nickname sul client e stampa tutta la lista. Se la condizione non è rispettata invece manda lo stesso messaggio appena ricevuto con in aggiunta il "nome" del client.
 Infine c'è un metodo che ritorna il nickname.
 
-**Gestione nickname** - Per la gestione dei nickname è stata scelta una <lista> perché di facile manipolazione e senza restrizioni legate all'allocazione di spazio
+**Gestione nickname** - Per la gestione dei nickname è stata scelta una _lista_ perché di facile manipolazione e senza restrizioni legate all'allocazione di spazio
