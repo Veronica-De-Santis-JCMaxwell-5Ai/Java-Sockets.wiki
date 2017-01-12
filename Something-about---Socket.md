@@ -1,7 +1,3 @@
-**<i>Terminologia</i>**
-
-**Server** - Device, di solito più potente degli altri, che si occupa di fornire un servizio agli elaboratori collegati. Il termine "server" può riferirsi sia ad hardware che a software.<br>
-**Client** - Indica una componente che accede ai sevizi di rete o alle risorse di un componente Server. Anche in questo caso il termine può far riferimento sia ad hardware che a software.
 
 **Socket** - Consente di comunicare attraverso la rete utilizzando la pila <b>TCP/IP</b> ed è quindi parte integrante del protocollo. Si tratta di un identificatore relativo a una porta, cioè a un punto di accesso/uscita: un processo che vuole inviare un  messaggio lo fa uscire dalla propria "interfaccia" sapendo che un infrastruttura esterna lo trasporterà attraverso la rete fino alla "interfaccia" del processo di destinazione. L'identificazione avviene conoscendo sia l'<i>indirizzo IP</i> che il <i>numero di porta</i> associato al processo in esecuzione su un host.<br>
 Di seguito sono elencate le funzioni più utilizzate per il linguaggio <b><i>Java</i></b> e per il <b><i>linguaggio C</i></b> nelle lezioni seguenti:
